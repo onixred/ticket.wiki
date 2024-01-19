@@ -53,7 +53,44 @@
 
 # Добавить библиотеку логирования 
 ## Описание задачи
-TODO добавить описание 
+1. Для логов использовать logback
+2. Добавить обертку (реализацию работы с логами через обертку смотреть код)
+<details>
+  <summary>Интерфейсы для обертки</summary>
+public class Log {
+
+public static void DEBUG(String message, Detail... details);
+
+public static void DEBUG(String message, Event event, Detail... details);
+
+public static void INFO(String message, Detail... details);
+
+public static void INFO(String message, Event event, Detail... details);
+
+public static void WARN(String message, Detail... details);
+
+public static void WARN(String message, Event event, Detail... details);
+
+public static void WARN(String message, Event event, Throwable causae, Detail... details);
+
+public static void ERROR(String message, Detail... details);
+
+public static void ERROR(String message, Event event, Detail... details);
+
+public static void ERROR(String message, Event event, Throwable causae, Detail... details);
+}
+
+
+public interface Event {
+String getErrorCode();
+String getDescription();
+}
+
+
+public interface Detail {
+ObjectNode toDetails() 
+}
+</details>
 
 # Добавить библиотеку чтения конфигурации
 ## Описание задачи
