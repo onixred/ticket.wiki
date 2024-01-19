@@ -113,7 +113,7 @@ TODO добавить описание
 2. Включаем в проект работу c очередью (spring-boot-starter-activemq) https://www.baeldung.com/spring-remoting-jms https://docs.spring.io/spring-boot/docs/2.0.x/reference/html/boot-features-messaging.html
 3. Программно при инициализации создаём очереди.
 4. Реализуем отправку сообщения в очередь (producer)
-5. Организуем чтения сообщения из очереди и отображение в логе (см. настройку логгирования проекта)  без аннотации  JmsListener https://stackoverflow.com/questions/60762328/spring-jmslistener-start-stop-while-application-is-running
+5. Организуем чтения сообщения из очереди и отображение в логе (см. настройку логгирования проекта)  без аннотации  JmsListener https://stackoverflow.com/questions/60762328/spring-jmslistener-start-stop-while-application-is-running https://www.fatalerrors.org/a/adding-consumers-dynamically-by-activemq.html
 
 # Добавить БЛ добавить статусы тикета и логику переходов
 ## Описание задачи
