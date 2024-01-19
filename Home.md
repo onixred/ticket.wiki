@@ -109,10 +109,41 @@ ObjectNode toDetails()
 1. Добавить библиотеку io.etcd.jetcd-core  https://github.com/etcd-io/jetcd
 2. Добавить обертку для работы с чтением конфигурации (смотреть код)
 2. Реализовать чтение параметров 
-    2.1. подключения к БД в момент старта приложения
-    2.2. вынести все параметры в ETCD
-3 Реализовать чтение обновляемого параметра при работе приложения (реализовать подписку на параметр).
+    1. подключения к БД в момент старта приложения
+    2. вынести все параметры в ETCD
+3. Реализовать чтение обновляемого параметра при работе приложения (реализовать подписку на параметр).
 
+<details>
+  <summary>Интерфейсы для обертки ETCD</summary>
+```java
+public class ETCD {
+public static void init(EtcdProperty);
+public static void Status getStatus();
+public static void void readEtcd(Class<T> clazz, String etcdKey, T defaultValue, Consumer<T> setter) throws EtcdException;
+public static void void readEtcd(Class<T> clazz, String etcdKey, T defaultValue, Consumer<T> setter, Boolean isShow) throws EtcdException;
+public static void void readEtcd(Class<T> clazz, String etcdKey, T defaultValue, Consumer<T> setter, Boolean isShow, WatchParams watchParams) throws EtcdException;
+public static void boolean testKey(String etcdKey);
+ 
+}
+
+class EtcdProperty {
+private String endpoints;
+private String requestTimeout;
+private String dialKeepAliveTime;
+private String dialKeepAliveTimeout;
+private String dialTimeout;
+private String keysPrefix;
+private String componentName;
+private String dc;
+private String instanceName;
+}
+
+class WatchParams {
+}
+
+```
+
+</details>
 
 
 # Добавить работу с GRPC (как клиент) **блокер задача эмулятор**
