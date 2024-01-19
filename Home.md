@@ -57,6 +57,9 @@
 2. Добавить обертку (реализацию работы с логами через обертку смотреть код)
 <details>
   <summary>Интерфейсы для обертки</summary>
+
+```java
+
 public class Log {
 
 public static void DEBUG(String message, Detail... details);
@@ -90,6 +93,7 @@ String getDescription();
 public interface Detail {
 ObjectNode toDetails() 
 }
+```
 </details>
 
 # Добавить библиотеку чтения конфигурации
