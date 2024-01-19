@@ -115,6 +115,10 @@ ObjectNode toDetails()
 
 <details>
   <summary>Интерфейсы для обертки ETCD</summary>
+
+
+```java
+
 ```java
 public class ETCD {
 public static void init(EtcdProperty);
@@ -141,7 +145,11 @@ private String instanceName;
 class WatchParams {
 }
 
+
 ```
+
+
+
 
 </details>
 
