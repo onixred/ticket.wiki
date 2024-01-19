@@ -119,7 +119,6 @@ ObjectNode toDetails()
 
 ```java
 
-```java
 public class ETCD {
 public static void init(EtcdProperty);
 public static void Status getStatus();
@@ -143,12 +142,17 @@ private String instanceName;
 }
 
 class WatchParams {
+TypeWatch type;
+Supplier<T> getter;
+Consumer<T> actionWatch
 }
 
 
+enum TypeWatch {
+WATCH,
+WATCH_WITHOUT_SETTER;
+} 
 ```
-
-
 
 
 </details>
