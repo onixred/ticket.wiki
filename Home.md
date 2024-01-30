@@ -41,7 +41,7 @@
 
 Продумать/выбрать структуру проекта (в зависимости от проекта можно архитектура проекта будет разной)
 * DDD (https://habr.com/ru/companies/dododev/articles/489352/)
-* Многослойная архитектура  (https://habr.com/ru/articles/667922/)
+* Многослойная архитектура  (https://systems.education/layered-architecture, https://habr.com/ru/articles/667922/)
 * трехслойная архитектура (устарела если использовать в чистом виде)
 * гексагональная архитектура (https://habr.com/ru/articles/267125/ , https://habr.com/ru/companies/timeweb/articles/771338/)
 
@@ -114,7 +114,7 @@ ObjectNode toDetails()
 3. Реализовать чтение обновляемого параметра при работе приложения (реализовать подписку на параметр).
 
 <details>
-  <summary>Интерфейсы для обертки ETCD</summary>
+  <summary>Класс для обертки ETCD</summary>
 
 
 ```java
