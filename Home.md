@@ -43,7 +43,7 @@
 * DDD (https://habr.com/ru/companies/dododev/articles/489352/)
 * Многослойная архитектура  (https://systems.education/layered-architecture, https://habr.com/ru/articles/667922/)
 * трехслойная архитектура (устарела если использовать в чистом виде)
-* гексагональная архитектура (https://habr.com/ru/articles/267125/ , https://habr.com/ru/companies/timeweb/articles/771338/)
+* гексагональная архитектура (https://habr.com/ru/articles/267125/ , https://habr.com/ru/companies/timeweb/articles/771338/) и https://habr.com/ru/companies/otus/articles/777260/
 
 Определить нужны ли такие слои и структуры как (спросить у  [@onixred](https://github.com/onixred). о правилах которые есть на проекте)
 * DTO
